@@ -12,7 +12,7 @@ I run [chucamo.org](https://chucamo.org) and maintain [OpenPMCA](https://github.
 
 ## Projects
 
-- **[MacGacha4Life](https://github.com/silent9669/MacGacha4Life)**: native Liquid Glass launcher for Genshin Impact, Honkai: Star Rail and Zenless Zone Zero on Apple Silicon. `Swift`
+- **[Gachapon](https://github.com/silent9669/Gachapon)**: Liquid Glass macOS launcher for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero and Petit Planet on Apple Silicon, with one-click Set Up & Play and daily redemption codes. `Swift` `SwiftUI`
 - **[ani-desk](https://github.com/silent9669/ani-desk)**: cross-platform anime streaming app with a Netflix-style interface and a secure Rust core. `Rust` `Tauri` `TypeScript`
 - **[any-watch](https://github.com/silent9669/any-watch)**: private family streaming for desktop, mobile and TV browsers. `Rust`
 
