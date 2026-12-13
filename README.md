@@ -6,7 +6,6 @@ I build software people use every day: native macOS apps in Swift, terminal and 
 
 - Building **[Chucamo](https://chucamo.org)**, an SAT preparation platform with full practice tests and study tools.
 - Maintaining **[OpenPMCA](https://github.com/OpenPMCA)**, an open project for Sony PMCA cameras.
-- Based in Ho Chi Minh City, Vietnam.
 
 ## Projects
 
