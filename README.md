@@ -4,7 +4,7 @@
 
 I like building things I end up using every day. Right now that means an anime player that lives in my terminal, a game launcher for my Mac, and an SAT practice site.
 
-Most of my code is Swift on macOS, Rust for anything that runs in a terminal, and JavaScript for the web. I also enjoy the unglamorous part, the installers, Homebrew formulas, auto-updates and release pipelines that let other people actually use what I make.
+Most of my code is Swift on macOS, Rust for anything that runs in a terminal, and JavaScript for the web.
 
 When I'm not coding, I'm probably watching anime or working on my Japanese. I also maintain [OpenPMCA](https://github.com/OpenPMCA), an open project for Sony PMCA cameras.
 
