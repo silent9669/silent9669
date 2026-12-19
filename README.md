@@ -19,14 +19,6 @@ When I'm not coding, I'm probably watching anime or working on my Japanese. I al
 **[Gachapon](https://github.com/silent9669/Gachapon)** · A macOS launcher for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero and Petit Planet on Apple Silicon. One click sets a game up and starts it, and it collects the daily redemption codes for you.<br />
 `Swift` `SwiftUI`
 
-## Stack
-
-| | |
-| --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=swift,rust,ts,js,py,go,cpp" alt="Swift, Rust, TypeScript, JavaScript, Python, Go, C++" /> |
-| **Apps** | <img src="https://skillicons.dev/icons?i=apple,tauri,react,vite,tailwind,threejs" alt="SwiftUI on macOS, Tauri, React, Vite, Tailwind CSS, Three.js" /> |
-| **Backend and data** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,sqlite" alt="Node.js, Express, FastAPI, MongoDB, SQLite" /> |
-| **Cloud and tooling** | <img src="https://skillicons.dev/icons?i=cloudflare,docker,githubactions,git,linux" alt="Cloudflare, Docker, GitHub Actions, Git, Linux" /> |
 
 <div align="center">
 
